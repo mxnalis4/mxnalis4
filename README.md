@@ -1,19 +1,19 @@
 
-<!-- MONALISA HENKELL | PROFESSIONAL PROFILE -->
+<!-- MONALISA HENKELL | PROFESSIONAL PORTFOLIO -->
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1C,50:164E63,100:7DD3FC&height=220&section=header&text=Monalisa%20Henkell&fontSize=45&fontColor=E0F2FE&animation=fadeIn&fontAlignY=38&desc=TECHNOLOGY%20%2F%2F%20INNOVATION%20%2F%2F%20DIGITAL%20SOLUTIONS&descSize=12&descAlignY=62"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=550&lines=Initializing+system...;Requirements+Engineering;Software+Quality+%26+Testing;Agile+Methodologies+%26+Scrum;Development+%26+UX%2FUI;Technology+with+purpose." alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=550&lines=Requirements+Engineering;Software+Quality+%26+Testing;Agile+Methodologies+%26+Scrum;Software+Development+%26+UX%2FUI;Technology+with+purpose." alt="Professional interests"/>
 
 <br/>
 
 ![Status](https://img.shields.io/badge/SYSTEM-ONLINE-7DD3FC?style=flat-square&labelColor=0D1726)
 ![Location](https://img.shields.io/badge/LOCATION-BRASILIA%20DF-7DD3FC?style=flat-square&labelColor=0D1726)
-![Language](https://img.shields.io/badge/ENGLISH-ADVANCED-7DD3FC?style=flat-square&labelColor=0D1726)
+![English](https://img.shields.io/badge/ENGLISH-ADVANCED-7DD3FC?style=flat-square&labelColor=0D1726)
 
-<a href="https://www.linkedin.com/in/monalisa-henkell/">
+<a href="https://www.linkedin.com/in/monalisa-henkell-b2637a325/">
 <img src="https://img.shields.io/badge/LinkedIn-0D1726?style=for-the-badge&logo=linkedin&logoColor=7DD3FC"/>
 </a>
 
@@ -21,27 +21,29 @@
 
 ---
 
-## 01 // About me
+## 01 // About Me
 
-Formada em **Análise e Desenvolvimento de Sistemas** 
-e graduanda em **Ciência da Computação pelo UniCEUB**.
+Olá, sou **Monalisa Henkell**, formada em 
+Análise e Desenvolvimento de Sistemas e graduanda 
+em Ciência da Computação pelo UniCEUB.
 
-Acredito que a tecnologia começa com boas perguntas, 
-e que grandes soluções nascem da capacidade de compreender 
-problemas antes de escrever código.
+Acredito que a tecnologia começa com boas perguntas 
+e que grandes soluções nascem da capacidade de 
+compreender problemas antes de escrever código.
 
-Tenho interesse em engenharia de requisitos, qualidade 
-de software, metodologias ágeis, desenvolvimento e UX/UI.
+Tenho interesse em engenharia de requisitos, 
+desenvolvimento de sistemas, qualidade de software, 
+metodologias ágeis e experiência do usuário.
 
 Busco desenvolver e analisar projetos que unam 
 **estratégia, criatividade e impacto**, transformando 
-necessidades em soluções digitais funcionais, intuitivas 
-e relevantes.
+necessidades reais em soluções digitais funcionais, 
+intuitivas e relevantes.
 
 <div align="center">
 
 ![Requirements](https://img.shields.io/badge/Requirements%20Engineering-0D1726?style=for-the-badge&logo=readthedocs&logoColor=7DD3FC)
-![QA](https://img.shields.io/badge/Software%20Quality-0D1726?style=for-the-badge&logo=checkmarx&logoColor=7DD3FC)
+![QA](https://img.shields.io/badge/Software%20Quality-0D1726?style=for-the-badge&logoColor=7DD3FC)
 ![Scrum](https://img.shields.io/badge/Scrum-0D1726?style=for-the-badge&logoColor=7DD3FC)
 ![UXUI](https://img.shields.io/badge/UX%2FUI-0D1726?style=for-the-badge&logo=figma&logoColor=7DD3FC)
 
@@ -59,9 +61,9 @@ e relevantes.
 
 <br/><br/>
 
-![SQL](https://img.shields.io/badge/SQL-0D1726?style=for-the-badge&logo=postgresql&logoColor=7DD3FC)
-![APIs](https://img.shields.io/badge/APIs-0D1726?style=for-the-badge&logo=fastapi&logoColor=7DD3FC)
-![Database](https://img.shields.io/badge/Database-0D1726?style=for-the-badge&logo=databricks&logoColor=7DD3FC)
+![SQL](https://img.shields.io/badge/SQL-0D1726?style=for-the-badge&logoColor=7DD3FC)
+![API](https://img.shields.io/badge/APIs-0D1726?style=for-the-badge&logoColor=7DD3FC)
+![Database](https://img.shields.io/badge/Database-0D1726?style=for-the-badge&logoColor=7DD3FC)
 ![Frontend](https://img.shields.io/badge/Front--end-0D1726?style=for-the-badge&logoColor=7DD3FC)
 
 </div>
@@ -70,7 +72,7 @@ e relevantes.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark" alt="Ferramentas"/>
+<img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark" alt="Git, GitHub e Figma"/>
 
 <br/><br/>
 
@@ -83,51 +85,185 @@ e relevantes.
 
 ---
 
-## 03 // Core Competencies
+## 03 // Featured Projects
 
-| Área | Conhecimentos e interesses |
-| :--- | :--- |
-| Requirements Engineering | Análise de requisitos, histórias de usuário e regras de negócio |
-| Software Quality | Fundamentos de testes, qualidade de software e automação de testes |
-| Agile Management | Scrum, Jira e gestão ágil de projetos |
-| Development | Java, JavaScript, HTML, CSS, SQL e APIs |
-| UX/UI | Usabilidade, interfaces e experiência do usuário |
-| Data Analysis | Análise de dados, indicadores e banco de dados |
-| Artificial Intelligence | Inteligência artificial generativa |
-| Soft Skills | Proatividade, colaboração e comunicação |
+> Soluções reais. Problemas reais. Tecnologia com propósito.
+
+### 01 — DuoDates | Innovation Award
+
+![Award](https://img.shields.io/badge/Innovation-Award-7DD3FC?style=for-the-badge&labelColor=0D1726)
+![Developer](https://img.shields.io/badge/Role-Developer-7DD3FC?style=for-the-badge&labelColor=0D1726)
+
+**Projeto Integrador — UniCEUB**
+
+O DuoDates surgiu a partir da identificação de uma 
+dor real do usuário: a dificuldade de encontrar 
+novas ideias e experiências para encontros.
+
+Desenvolvemos uma plataforma que permite descobrir 
+locais e atividades através de filtros de preço, 
+localização e tipo de encontro, facilitando a 
+tomada de decisão e incentivando o comércio local.
+
+Atuei como desenvolvedora no projeto, colaborando 
+na transformação de uma necessidade do usuário 
+em uma solução digital funcional.
+
+O projeto recebeu uma premiação de inovação, 
+reconhecendo sua proposta diferenciada.
+
+**Competências aplicadas:**
+
+- Identificação de problemas e necessidades
+- Análise de requisitos
+- Desenvolvimento de sistemas
+- Experiência do usuário
+- Trabalho colaborativo
+- Inovação tecnológica
+
+<a href="https://duodates.rf.gd/?i=1">
+<img src="https://img.shields.io/badge/ACESSAR%20DUODATES-7DD3FC?style=for-the-badge&logo=googlechrome&logoColor=0D1726" alt="Acessar DuoDates"/>
+</a>
 
 ---
 
-## 04 // Education
+### 02 — Aura Box | Unlock Your Essence
 
-**Ciência da Computação**  
+![Project](https://img.shields.io/badge/Project-Authorial-7DD3FC?style=for-the-badge&labelColor=0D1726)
+![Experience](https://img.shields.io/badge/Experience-Physical%20%26%20Digital-7DD3FC?style=for-the-badge&labelColor=0D1726)
+
+A Aura Box é um projeto autoral que propõe uma 
+nova maneira de presentear, conectando produtos 
+físicos, personalização e experiências digitais.
+
+A plataforma oferece boxes temáticas desenvolvidas 
+para diferentes estilos, momentos e personalidades, 
+transformando o ato de presentear em uma experiência 
+mais significativa.
+
+Seu principal diferencial tecnológico é a 
+**Aura Memory**, uma experiência digital personalizada 
+que reúne fotografias, mensagens afetivas e músicas 
+em uma página exclusiva, acessada através de QR Code.
+
+A proposta vai além do e-commerce tradicional, 
+utilizando a tecnologia para conectar pessoas, 
+emoções e memórias.
+
+**Minha atuação no projeto:**
+
+- Idealização do produto e da proposta de valor
+- Engenharia e análise de requisitos
+- Definição de regras de negócio
+- Prototipação e desenvolvimento de interfaces
+- UX/UI e jornada do usuário
+- Integração de APIs
+- Testes e validação de funcionalidades
+- Análise de riscos de segurança
+- Desenvolvimento assistido por IA com Lovable
+
+<a href="https://aura-box-creative-studio.lovable.app">
+<img src="https://img.shields.io/badge/ACESSAR%20AURA%20BOX-7DD3FC?style=for-the-badge&logo=googlechrome&logoColor=0D1726" alt="Acessar Aura Box"/>
+</a>
+
+---
+
+### 03 — Impressus Print | Digital Commerce
+
+![Project](https://img.shields.io/badge/Project-Commercial-7DD3FC?style=for-the-badge&labelColor=0D1726)
+![Solution](https://img.shields.io/badge/Solution-E--commerce-7DD3FC?style=for-the-badge&labelColor=0D1726)
+
+Plataforma de comércio eletrônico desenvolvida 
+para atender às necessidades reais de uma empresa 
+do segmento gráfico e de comunicação visual.
+
+O projeto nasceu da necessidade de digitalizar 
+processos comerciais, facilitar a aquisição de 
+produtos personalizados e centralizar a gestão 
+de pedidos.
+
+A solução contempla fluxos de compra, solicitações 
+de orçamento, especificações de produtos, integração 
+de pagamentos e acompanhamento do ciclo de vida 
+dos pedidos.
+
+O objetivo é conectar as necessidades do negócio 
+à tecnologia, promovendo eficiência operacional 
+e uma melhor experiência para os clientes.
+
+**Minha atuação no projeto:**
+
+- Levantamento e análise de requisitos
+- Modelagem de regras de negócio
+- Definição dos fluxos de compra
+- Integração com API de pagamentos Asaas
+- Especificação de painel administrativo
+- UX/UI e usabilidade
+- Testes funcionais
+- Identificação de riscos de segurança
+- Desenvolvimento assistido por IA com Lovable
+
+<a href="https://www.impressusprint.com">
+<img src="https://img.shields.io/badge/ACESSAR%20IMPRESSUS%20PRINT-7DD3FC?style=for-the-badge&logo=googlechrome&logoColor=0D1726" alt="Acessar Impressus Print"/>
+</a>
+
+---
+
+## 04 // Core Competencies
+
+| Área | Conhecimentos e competências |
+| :--- | :--- |
+| Requirements Engineering | Análise de requisitos, histórias de usuário e regras de negócio |
+| Software Quality | Fundamentos de testes, qualidade e automação de testes |
+| Agile Management | Scrum, Jira e gestão ágil de projetos |
+| Development | Java, JavaScript, HTML, CSS, SQL e APIs |
+| UX/UI | Prototipação, interfaces e usabilidade |
+| Data Analysis | Banco de dados, análise de dados e indicadores |
+| Artificial Intelligence | IA generativa e desenvolvimento assistido |
+| Soft Skills | Comunicação, proatividade e colaboração |
+
+---
+
+## 05 // Education
+
+**Ciência da Computação**
+
 UniCEUB | 2026 — 2030 | Em andamento
 
-**Análise e Desenvolvimento de Sistemas**  
+**Análise e Desenvolvimento de Sistemas**
+
 UniCEUB | 2023 — 2026 | Concluído
 
-**Inglês Avançado**  
+**Inglês Avançado**
+
 CNA Master English
 
 ---
 
-## 05 // Professional Journey
+## 06 // Professional Journey
 
 ### Place TI — Brasília, Brasil
 
 Experiência com análise de dados e indicadores, 
-UX/UI, usabilidade e desenvolvimento de iniciativas digitais.
+UX/UI, usabilidade, comunicação visual e 
+desenvolvimento de iniciativas digitais.
+
+Atuação na identificação de oportunidades de 
+melhoria e na transformação de informações 
+em soluções voltadas à experiência do usuário.
 
 ### Wisp Resort — Maryland, United States
 
-Experiência profissional internacional, desenvolvendo 
-comunicação em inglês, resolução de problemas, 
+Experiência profissional internacional, 
+desenvolvendo habilidades de comunicação 
+em inglês, resolução de problemas, 
 adaptabilidade e trabalho em equipe.
 
 ### Cidadania4U — Brasília, Brasil
 
-Experiência com ferramentas digitais, sistemas de gestão 
-e otimização de fluxos de trabalho em ambiente ágil.
+Experiência com ferramentas digitais, 
+sistemas de gestão e otimização de 
+fluxos de trabalho em ambiente ágil.
 
 <div align="center">
 
@@ -138,7 +274,7 @@ e otimização de fluxos de trabalho em ambiente ágil.
 
 ---
 
-## 06 // Certifications & Courses
+## 07 // Courses & Continuous Learning
 
 | Formação complementar | Instituição |
 | :--- | :--- |
@@ -151,31 +287,6 @@ e otimização de fluxos de trabalho em ambiente ágil.
 
 ---
 
-## 07 // Project Workspace
-
-<div align="center">
-
-<a href="https://github.com/mxnalis4/aura-box-creative-studio">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=mxnalis4&repo=aura-box-creative-studio&bg_color=0D1726&title_color=7DD3FC&text_color=CBD5E1&icon_color=7DD3FC&border_color=28445E"/>
-</a>
-
-<a href="https://github.com/mxnalis4/monalisa-creative-studio">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=mxnalis4&repo=monalisa-creative-studio&bg_color=0D1726&title_color=7DD3FC&text_color=CBD5E1&icon_color=7DD3FC&border_color=28445E"/>
-</a>
-
-</div>
-
-### Project Roadmap
-
-| Projeto planejado | Área |
-| :--- | :--- |
-| Requirements Lab | Engenharia de requisitos |
-| Agile Workspace | Scrum e gestão de projetos |
-| QA Testing Lab | Testes e qualidade de software |
-| Energy Dashboard | Desenvolvimento e análise de dados |
-
----
-
 ## 08 // Current Mission
 
 ```bash
@@ -185,14 +296,22 @@ monalisa@system:~$ initialize
 [ OK ] Computer Science Student
 [ OK ] Advanced English
 [ OK ] International Experience
+[ OK ] Award-Winning Academic Project
 
-monalisa@system:~$ current_objectives
+monalisa@system:~$ professional_focus
 
-> Transform requirements into effective solutions.
-> Explore software quality and testing.
-> Improve development skills.
-> Apply agile methodologies in real projects.
-> Build technology with purpose.
+> Requirements Engineering
+> Software Development
+> Agile Methodologies
+> Software Quality & Testing
+> User Experience
+> Digital Innovation
+
+monalisa@system:~$ mission
+
+Understand problems.
+Build meaningful solutions.
+Deliver value through technology.
 
 monalisa@system:~$ status
 
@@ -203,68 +322,20 @@ READY FOR NEW CHALLENGES
 
 ---
 
-## 09 // GitHub Analytics
+## 09 // Connect with Me
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mxnalis4&show_icons=true&bg_color=0D1726&title_color=7DD3FC&text_color=CBD5E1&icon_color=7DD3FC&border_color=28445E&hide_rank=true"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mxnalis4&layout=compact&bg_color=0D1726&title_color=7DD3FC&text_color=CBD5E1&border_color=28445E"/>
-
-<br/><br/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=mxnalis4&background=0D1726&border=28445E&stroke=28445E&ring=7DD3FC&fire=BAE6FD&currStreakNum=E0F2FE&sideNums=E0F2FE&currStreakLabel=7DD3FC&sideLabels=7DD3FC&dates=94A3B8"/>
-
-</div>
-
-### Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mxnalis4&bg_color=0D1726&color=7DD3FC&line=38BDF8&point=E0F2FE&area=true&area_color=164E63&hide_border=true"/>
-
-</div>
-
----
-
-## 10 // Achievements
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=mxnalis4&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4"/>
-
-</div>
-
----
-
-<!--
-Ative depois de executar o workflow Snake.
-
-## Contribution Snake
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/mxnalis4/mxnalis4/output/github-contribution-grid-snake.svg"/>
-
-</div>
-
----
--->
-
-## 11 // Connect with me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/monalisa-henkell/">
-<img src="https://img.shields.io/badge/LinkedIn-0D1726?style=for-the-badge&logo=linkedin&logoColor=7DD3FC"/>
+<a href="https://www.linkedin.com/in/monalisa-henkell-b2637a325/">
+<img src="https://img.shields.io/badge/LinkedIn-0D1726?style=for-the-badge&logo=linkedin&logoColor=7DD3FC" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:henkellmonalisa70@gmail.com">
-<img src="https://img.shields.io/badge/Email-0D1726?style=for-the-badge&logo=gmail&logoColor=7DD3FC"/>
+<img src="https://img.shields.io/badge/Email-0D1726?style=for-the-badge&logo=gmail&logoColor=7DD3FC" alt="Email"/>
 </a>
 
 <a href="https://github.com/mxnalis4">
-<img src="https://img.shields.io/badge/GitHub-0D1726?style=for-the-badge&logo=github&logoColor=7DD3FC"/>
+<img src="https://img.shields.io/badge/GitHub-0D1726?style=for-the-badge&logo=github&logoColor=7DD3FC" alt="GitHub"/>
 </a>
 
 <br/><br/>
@@ -275,7 +346,7 @@ Ative depois de executar o workflow Snake.
 
 <br/>
 
-![Status](https://img.shields.io/badge/END%20OF%20TRANSMISSION-SYSTEM%20ONLINE-7DD3FC?style=flat-square&labelColor=0D1726)
+![Status](https://img.shields.io/badge/SYSTEM-ONLINE-7DD3FC?style=flat-square&labelColor=0D1726)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1C,50:164E63,100:7DD3FC&height=100&section=footer"/>
 
