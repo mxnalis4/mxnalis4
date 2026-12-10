@@ -89,10 +89,12 @@ intuitivas e relevantes.
 
 > Soluções reais. Problemas reais. Tecnologia com propósito.
 
+
 ### 01 — DuoDates | Innovation Award
 
 ![Award](https://img.shields.io/badge/Innovation-Award-7DD3FC?style=for-the-badge&labelColor=0D1726)
 ![Developer](https://img.shields.io/badge/Role-Developer-7DD3FC?style=for-the-badge&labelColor=0D1726)
+![Management](https://img.shields.io/badge/Role-Project%20Manager-7DD3FC?style=for-the-badge&labelColor=0D1726)
 
 **Projeto Integrador — UniCEUB**
 
@@ -102,23 +104,34 @@ novas ideias e experiências para encontros.
 
 Desenvolvemos uma plataforma que permite descobrir 
 locais e atividades através de filtros de preço, 
-localização e tipo de encontro, facilitando a 
-tomada de decisão e incentivando o comércio local.
+localização e tipo de encontro, facilitando a tomada 
+de decisão e incentivando o comércio local.
 
-Atuei como desenvolvedora no projeto, colaborando 
-na transformação de uma necessidade do usuário 
-em uma solução digital funcional.
+Atuei como **Gerente de Projetos e Desenvolvedora**, 
+sendo responsável pela organização das demandas, 
+distribuição de tarefas, definição de prioridades 
+e prazos, além do acompanhamento das entregas 
+e da evolução do projeto.
 
-O projeto recebeu uma premiação de inovação, 
+Minha atuação conectou a gestão da equipe ao 
+desenvolvimento técnico, buscando garantir o 
+alinhamento entre as necessidades dos usuários 
+e os objetivos do projeto.
+
+O projeto recebeu uma **premiação de inovação**, 
 reconhecendo sua proposta diferenciada.
 
-**Competências aplicadas:**
+**Minha atuação e competências aplicadas:**
 
-- Identificação de problemas e necessidades
-- Análise de requisitos
+- Gestão e planejamento de projetos
+- Liderança e organização da equipe
+- Distribuição e priorização de demandas
+- Definição e acompanhamento de prazos
+- Monitoramento das entregas
+- Levantamento e análise de requisitos
 - Desenvolvimento de sistemas
-- Experiência do usuário
-- Trabalho colaborativo
+- UX/UI e experiência do usuário
+- Comunicação e trabalho colaborativo
 - Inovação tecnológica
 
 <a href="https://duodates.rf.gd/?i=1">
@@ -126,6 +139,7 @@ reconhecendo sua proposta diferenciada.
 </a>
 
 ---
+
 
 ### 02 — Aura Box | Unlock Your Essence
 
